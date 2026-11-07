@@ -8,6 +8,6 @@ git commit -m "Auto backup: %DATE% %TIME%"
 git push
 
 echo ========================================
-echo   Completed!
+echo   Completed ok!
 echo ========================================
 pause
