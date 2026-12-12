@@ -465,11 +465,13 @@
                         </span>
                         
                         <?php if ($essay['last_score'] !== NULL): ?>
-                            <?php 
-                                $score = floatval($essay['last_score']);
-                                $score_class = 'score-low';
-                                if ($score >= 80) $score_class = 'score-high';
-                                elseif ($score >= 50) $score_class = 'score-medium';
+                            <?php
+                            $score = floatval($essay['last_score']);
+                            $score_class = 'score-low';
+                            if ($score >= 80)
+                                $score_class = 'score-high';
+                            elseif ($score >= 50)
+                                $score_class = 'score-medium';
                             ?>
                             <span class="score-badge <?php echo $score_class; ?>" title="Điểm số lần tập gần nhất">
                                 <i class="fa-solid fa-bullseye"></i> Gần nhất: <?php echo round($score, 1); ?>%
@@ -522,7 +524,11 @@
         <?php foreach ($essays as $essay): ?>
             <div class="essay-card" id="essay-card-all-<?php echo $essay['id']; ?>">
                 <div class="essay-header">
-                    <h3 class="essay-title"><?php echo html_escape($essay['title']); ?></h3>
+                    <h3 class="essay-title">
+                        <a style="text-decoration: none;" href="<?php echo base_url('essay/read/' . $essay['id']) ?>">
+                        <?php echo html_escape($essay['title']); ?>
+                        </a>
+                    </h3>
                     <div class="essay-meta">
                         <span class="meta-badge" title="Số từ tiếng Anh">
                             <i class="fa-solid fa-file-word"></i> <?php echo $essay['word_count']; ?> từ
@@ -532,11 +538,13 @@
                         </span>
                         
                         <?php if ($essay['last_score'] !== NULL): ?>
-                            <?php 
-                                $score = floatval($essay['last_score']);
-                                $score_class = 'score-low';
-                                if ($score >= 80) $score_class = 'score-high';
-                                elseif ($score >= 50) $score_class = 'score-medium';
+                            <?php
+                            $score = floatval($essay['last_score']);
+                            $score_class = 'score-low';
+                            if ($score >= 80)
+                                $score_class = 'score-high';
+                            elseif ($score >= 50)
+                                $score_class = 'score-medium';
                             ?>
                             <span class="score-badge <?php echo $score_class; ?>" title="Điểm số lần tập gần nhất">
                                 <i class="fa-solid fa-bullseye"></i> Gần nhất: <?php echo round($score, 1); ?>%
