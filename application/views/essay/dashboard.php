@@ -525,7 +525,7 @@
             <div class="essay-card" id="essay-card-all-<?php echo $essay['id']; ?>">
                 <div class="essay-header">
                     <h3 class="essay-title">
-                        <a style="text-decoration: none;" href="<?php echo base_url('essay/read/' . $essay['id']) ?>">
+                        <a style="text-decoration: none;" href="<?php echo base_url('essay/practice/' . $essay['id']) ?>">
                         <?php echo html_escape($essay['title']); ?>
                         </a>
                     </h3>
