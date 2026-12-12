@@ -1,3 +1,4 @@
+<style>
     .practice-header {
         background: var(--panel-bg);
         border: 1px solid var(--panel-border);
